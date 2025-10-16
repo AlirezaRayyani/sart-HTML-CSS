@@ -1,0 +1,94 @@
+body {
+  height: 100vh;
+  background-color: beige;
+}
+.headerWeb {
+  background: linear-gradient(
+    to right,
+    rgba(225, 117, 16, 0.836),
+    rgba(3, 202, 132, 0.901),
+    rgba(235, 30, 163, 0.792)
+  );
+  height: 20%;
+  text-align: center;
+}
+#main {
+  background-color: rgba(226, 210, 29, 0.341);
+  height: 60%;
+  padding: 1px;
+  background-blend-mode: overlay;
+  background: url(/assets/image/photo_2025-10-08_21-11-58.jpg) center / cover,
+    linear-gradient(
+      45deg,
+      black,
+      rgba(246, 189, 45, 0.1),
+      rgba(97, 254, 86, 0.1),
+      rgba(62, 254, 231, 0.1),
+      rgba(203, 59, 255, 0.1),
+      rgba(255, 0, 0, 0.1),
+      rgb(0, 0, 0)
+    );
+  text-align: center;
+}
+.footerWeb {
+  background: linear-gradient(
+    45deg,
+    rgba(152, 43, 247, 0.907),
+    rgba(50, 251, 50, 0.874),
+    rgb(255, 234, 75)
+  );
+  height: 20%;
+}
+.headerWeb h1 {
+  background-color: rgb(227, 34, 231);
+  width: 150px;
+  height: 90px;
+  line-height: 100px;
+  display: inline-block;
+  border-radius: 20px;
+  box-shadow: 0 0px 20px black;
+  border: 2px solid black;
+}
+.galleryBox {
+  width: 600px;
+  height: 100%;
+  background-color: rgba(239, 170, 170, 0.567);
+  display: inline-block;
+}
+.imageSection1,
+.imageSection2,
+.imageSection3 {
+  width: 30%;
+  height: 100%;
+  display: inline-block;
+  padding: 0 5px 0 5px;
+}
+img {
+  width: 100%;
+  object-fit: cover;
+  margin: 8px 0 8px 0;
+  border-radius: 5px;
+}
+.imageSection2 .image1 {
+  margin: 20px 0 20px 0;
+}
+.imageSection2 .image2 {
+  margin: 20px 0 20px 0;
+  width: 100px;
+  border-radius: 100%;
+}
+.imageSection2 .image2 {
+  margin: 20px 0 20px 0;
+}
+.paraghraph {
+  display: inline-block;
+  width: 25%;
+  background-color: rgba(31, 222, 215, 0.553);
+  border-radius: 20px;
+  text-align: justify;
+  padding: 0 10px 0 10px;
+  vertical-align: top;
+}
+.paraghraph h1{
+    text-shadow: 0 0 10px yellow;
+}
